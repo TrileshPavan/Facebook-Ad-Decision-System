@@ -1,0 +1,53 @@
+{
+  "execution_id": "EXEC_20260218_002046",
+  "query": "Why is my ROAS declining?",
+  "timestamp": "2026-02-18T00:20:46.757750",
+  "execution_time_seconds": 0.09619,
+  "log": [
+    {
+      "timestamp": "2026-02-18T00:20:46.677749",
+      "agent": "planner",
+      "status": "success",
+      "details": {
+        "execution_time": 0.001872,
+        "output_size": 676
+      }
+    },
+    {
+      "timestamp": "2026-02-18T00:20:46.756041",
+      "agent": "data_agent",
+      "status": "success",
+      "details": {
+        "execution_time": 0.050183,
+        "output_size": 1678610
+      }
+    },
+    {
+      "timestamp": "2026-02-18T00:20:46.756660",
+      "agent": "insight_agent",
+      "status": "success",
+      "details": {
+        "execution_time": 0.000328,
+        "output_size": 661
+      }
+    },
+    {
+      "timestamp": "2026-02-18T00:20:46.757249",
+      "agent": "evaluator",
+      "status": "success",
+      "details": {
+        "execution_time": 0.000375,
+        "output_size": 1127
+      }
+    },
+    {
+      "timestamp": "2026-02-18T00:20:46.757742",
+      "agent": "creative_agent",
+      "status": "success",
+      "details": {
+        "execution_time": 0.000264,
+        "output_size": 5133
+      }
+    }
+  ]
+}
